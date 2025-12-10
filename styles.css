@@ -1,0 +1,145 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap');
+@import url("https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css");
+
+/* VARIABLES */
+:root{
+    /* Acordate del color primario */
+    --color-primario-700:#3C315B;
+    --color-secundario-500:#ACA0F2;
+    --color-secundario-200:#D5D1F4;
+    --bg-color-300:#F5F2FF;
+    --color-terciario-100:#FDFCFE;
+}
+
+*{
+  font-family: "DM Sans", sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  /* Utilizo la variable de color primario */
+  color: var(--color-primario-700);
+}
+
+body{
+    background-color: var(--bg-color-300);
+}
+ul, ol{
+    list-style: none; /* borra todos los estilos de las listas */
+}
+
+.content-container{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 1500px;
+    align-items: center;
+}
+.btn-primary{
+    padding: 16px 32px;
+    border-radius: 100px;
+    background-color: var(--color-secundario-500);
+    font-weight: 600;
+}
+.btn-primary:hover{
+    background-color: var(--color-secundario-200);
+}
+.btn-secundary{
+    border: none;
+    border-radius: 100%;
+    background-color: var(--color-terciario-100);
+    padding: 16px;
+    width: 56px;
+    height: 56px;
+    font-size: 18px;
+}
+.btn-secundary:hover{
+    background-color: var(--color-secundario-200);
+}
+.header{
+    background-color: var(--bg-color-300);
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    height: 94px;
+    padding: 0 32px;
+}
+.logo-container{
+    width: 150px;
+    height: 30px;
+}
+.nav-list{
+    display: flex;
+    background-color: var(--color-terciario-100);
+    height: 62px;
+    border-radius: 100px;
+    padding: 8px;
+}
+.nav-item{
+    padding: 12px 24px;
+    font-weight: 600px;
+    align-items: center;
+}
+
+.nav-item:hover{/* cuando estes encima del elemento vas a aplicar este estilo */
+    background-color: var(--color-secundario-200);
+    cursor: pointer;
+    border-radius: 92px;/* border-radius(100px) - padding del padre(8px) */
+}
+.actions{
+    background-color: var();
+    display: flex;
+    gap: 8px;
+    align-content: center;
+}
+.btn-menu{
+    display: none;
+}
+
+.header__logo__mobile{
+    display: none;
+}
+
+@media screen and (max-width:1000px) {
+    header nav{
+        display: none;
+    }
+    .btn-search{
+        display: none;
+    }
+    .btn-menu{
+        display: flex;
+    }
+}
+@media(width < 770px){
+    .header__logo{
+        display: none;
+    }
+    .header__logo__mobile{
+        display: flex;
+        height: 36px;
+    }
+    .logo-container{
+    width: 50px;
+    }
+    .btn-primary{
+        font-size: 14px;
+        padding: 16px 24px;
+    }
+    .header{
+        padding: 0 20px;
+    }
+}
+
+
+/* RESPONSIBLE Cuando el tamaño de la pantalla sea menor a 1200px */
+/* @media screen and (max-width:1100px){
+    body{
+        background-color: red;
+    }
+} */
+/* 
+    @media(widht < 1200px) otra forma de hacerlo
+    Desktop first: primero desarrolamos para desktop y despues vamos bajando las medidas 
+    Mobile first: primero para movil y luego a desktop
+*/
